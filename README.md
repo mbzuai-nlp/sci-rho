@@ -6,7 +6,7 @@
 
 <sup>1</sup>MBZUAI &nbsp; <sup>2</sup>Binus University &nbsp; <sup>3</sup>Bandung Institute of Technology &nbsp; <sup>\*</sup>Equal contribution
 
-[![Project Page](https://img.shields.io/badge/Project_Page-ikhlasulhanif.github.io%2Fsci--rho-1f5fa8.svg)](https://ikhlasulhanif.github.io/sci-rho/)
+[![Project Page](https://img.shields.io/badge/Project_Page-mbzuai--nlp.github.io%2Fsci--rho-1f5fa8.svg)](https://mbzuai-nlp.github.io/sci-rho/)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.08034-b31b1b.svg)](https://arxiv.org/abs/2606.08034)
 [![Dataset](https://img.shields.io/badge/🤗%20Dataset-sci--rho-yellow.svg)](https://huggingface.co/datasets/ikhlasulakmalh/sci-rho)
 
@@ -47,7 +47,7 @@ print(ds[0]["question_english"], ds[0]["answer"])
 The code uses Python 3.11 and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/IkhlasulHanif/sci-rho.git
+git clone https://github.com/mbzuai-nlp/sci-rho.git
 cd sci-rho
 uv sync
 ```
